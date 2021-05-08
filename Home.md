@@ -19,10 +19,10 @@ Note: if you want to run zookeeper from kafka and not by using the above steps t
 4.	Navigate to the extracted Kafka Directory:
  
 
-5.	Run the following to start zookeeper from kafka if you are not using the above option. \bin\windows\zookeeper-server-start.bat .\config\zookeeper.properties
+5.	Run the following to start zookeeper from kafka if you are not using the above option. .\bin\windows\zookeeper-server-start.bat .\config\zookeeper.properties
  
 6.	Run the following to start kafka.
-.\bin\windows\kafka-server-start.bat .\config\server.properties
+ .\bin\windows\kafka-server-start.bat .\config\server.properties
  
 
 
